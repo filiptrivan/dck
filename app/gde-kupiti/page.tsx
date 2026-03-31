@@ -1,0 +1,26 @@
+import CTA from "@/components/cta";
+import HeroHeader from "@/components/hero-header";
+import WhereToBuyContent from "@/components/where-to-buy/where-to-buy-content";
+import { createPageMetadata } from "@/lib/metadata";
+
+export const metadata = createPageMetadata({
+  title: "Gde kupiti",
+  description:
+    "Pronađi ovlašćene prodavnice i servise DCK alata širom Srbije.",
+  canonicalUrl: "/gde-kupiti",
+});
+
+const WhereToBuyPage = () => {
+  return (
+    <div>
+      <HeroHeader
+        title="Gde kupiti"
+        description="Pronađi ovlašćene prodavnice i servise DCK alata širom Srbije."
+      />
+      <WhereToBuyContent />
+      <CTA />
+    </div>
+  );
+};
+
+export default WhereToBuyPage;
